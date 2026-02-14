@@ -2,7 +2,7 @@ Smart Bookmark App
 
 A secure, real-time bookmark management application built using Next.js and Supabase, featuring Google OAuth authentication, Row Level Security (RLS), and live updates.
 
-Live Demo: https://your-vercel-url.vercel.app
+Live Demo: https://smart-bookmark-app-snowy-seven.vercel.app/
 
 GitHub Repository: https://github.com/sowmya03raju/smart-bookmark-app
 
@@ -88,7 +88,7 @@ Run Development Server
 npm run dev
 
 Visit:
-http://localhost:
+http://localhost:3000
 
 Deployment:
 The application is deployed using Vercel.
